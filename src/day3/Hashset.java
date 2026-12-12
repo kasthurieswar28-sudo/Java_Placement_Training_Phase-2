@@ -19,7 +19,15 @@ public class Hashset {
 		System.out.println(b);
 		
 		
+		// removing duplicate// 
 		
+//				Set<Integer> seen=new HashSet<>();
+//				int [] a= {1,2,2,3,4,3};
+//				for(int num:a) {
+//					if(!seen.contains(num));
+//					seen.add(num);
+//				}
+//				System.out.println(seen);
 		
 		
 	}
