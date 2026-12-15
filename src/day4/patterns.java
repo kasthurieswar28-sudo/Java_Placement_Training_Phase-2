@@ -30,12 +30,12 @@ public class patterns {
 		
 		// 3
 		
-//		for(int i=1;i<=a;i++) {
-//			for(int j=1;j<=a;j++) {
-//				System.out.print((char)+(i+64)+" ");
-//			}
-//			System.out.println();
-//		}
+		for(int i=1;i<=a;i++) {
+			for(int j=1;j<=a;j++) {
+				System.out.print((char)+(i+64)+" ");
+			}
+			System.out.println();
+		}
 		
 		
 		// 4
@@ -67,6 +67,7 @@ public class patterns {
 		
 		
          //7
+
 //		char[] arr=s.toCharArray();
 //		for(int i=0;i<=arr.length;i++) {
 //      		for(int j=0;j<=arr.length;j++) {
@@ -77,31 +78,32 @@ public class patterns {
 		
 		
 		//8 
-//		for(int i=1;i<=a;i++) {
-//			for(int j=1;j<=i;j++) {
-//				System.out.print(i+" ");
-//			}
-//			System.out.println();
-//		}
-//		
+
+		// for(int i=1;i<=a;i++) {
+		// 	for(int j=1;j<=i;j++) {
+		// 		System.out.print(i+" ");
+		// 	}
+		// 	System.out.println();
+		// }
+		
 		
 		//9
-//		
-//		for(int i=a;i>=1;i--) {
-//		  for(int j=a;j>=i;j--) {
-//			System.out.print(i+" ");
-//		}
-//		System.out.println();
-//	}
+		
+	// 	for(int i=a;i>=1;i--) {
+	// 	  for(int j=a;j>=i;j--) {
+	// 		System.out.print(i+" ");
+	// 	}
+	// 	System.out.println();
+	// }
 		
 		//10 
 		
-		for(int i=1;i<=a;i++) {
-		  for(int j=a;j>=i;j--) {
-			System.out.print(i+" ");
-		}
-		System.out.println();
-}
+// 		for(int i=1;i<=a;i++) {
+// 		  for(int j=a;j>=i;j--) {
+// 			System.out.print(i+" ");
+// 		}
+// 		System.out.println();
+// }
 	}
 
 }
