@@ -11,7 +11,6 @@ public class ReverseLinkedList {
         }
         return head;
     }
-
 	public static Node reverse(Node head) {
 		Node current =head;
 		Node prev=null;
@@ -34,8 +33,8 @@ public class ReverseLinkedList {
 		Node head=build(1,2,3,4,5);
 		head=reverse(head);
 		print(head);
-
 	}
 }
+
 
 
