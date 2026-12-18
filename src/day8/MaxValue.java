@@ -9,12 +9,12 @@ public class MaxValue {
             this.data = data;
         }
     }
-    static int maxValue(Node head) {
-        if (head == null) {
+    static int maxValue(Node node) {
+        if (node == null) {
             return Integer.MIN_VALUE;
         }
-        return Math.max(head.data,
-                Math.max(maxValue(head.left), maxValue(head.right)));
+        return Math.max(node.data,
+                Math.max(maxValue(node.left), maxValue(node.right)));
     }
     public static void main(String[] args) {
         Node root = new Node(1);

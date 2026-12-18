@@ -9,14 +9,14 @@ public class CountLeafNodes {
         }
     }
     int temp = 0;
-    int count(Node head) {
-        if (head == null) {
+    int count(Node node) {
+        if (node == null) {
         	return 0;
         }
-        if(head.left==null &&head.right==null) {
+        if(node.left==null &&node.right==null) {
         	return 1;
         }
-		return count(head.left)+count(head.right);
+		return count(node.left)+count(node.right);
         
     }
     public static void main(String[] args) {

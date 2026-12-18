@@ -7,11 +7,11 @@ public class HeightOfTree {
             this.data = data;
         }
     }
-    static int height(Node head) {
-        if (head == null) {
+    static int height(Node node) {
+        if (node == null) {
             return 0;
         }
-       return 1+Math.max(height(head.left), height(head.right));
+       return 1+Math.max(height(node.left), height(node.right));
     }
     public static void main(String[] args) {
         Node root = new Node(1);

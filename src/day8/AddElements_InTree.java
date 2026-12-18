@@ -8,13 +8,13 @@ public class AddElements_InTree {
 			this.data=data;
 		}
 	}
-	 static void print(Node head) {
-		if(head==null) {
+	 static void print(Node node) {
+		if(node==null) {
 			return;
 		}
-		print(head.left);
-		System.out.print(head.data+" ");
-		print(head.right);
+		print(node.left);
+		System.out.print(node.data+" ");
+		print(node.right);
 	}
 	static void add(Node root,int val) {
 		 if(root!=null) {
